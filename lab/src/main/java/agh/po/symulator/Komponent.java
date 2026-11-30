@@ -1,9 +1,14 @@
 package agh.po.symulator;
 
 public class Komponent {
-    String producent;
-    String model;
+    private String producent;
+    private String model;
 
+
+    public Komponent(){
+        this.producent = "nieznany producent";
+        this.model = "nieznany model";
+    }
     public Komponent(String producent, String model){
         this.producent = producent;
         this.model = model;

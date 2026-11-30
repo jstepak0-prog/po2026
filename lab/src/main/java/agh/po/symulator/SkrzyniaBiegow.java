@@ -1,18 +1,50 @@
 package agh.po.symulator;
 
-public class SkrzyniaBiegow {
-    int aktualnyBieg;
-    int iloscBiegow;
+public class SkrzyniaBiegow extends Komponent{
+    private int aktualnyBieg;
+    private int iloscBiegow;
+    private Sprzeglo sprzeglo;
 
-    void zwiekszBieg(){
+    public SkrzyniaBiegow() {
+        super();
+        this.iloscBiegow = 5;
+        this.aktualnyBieg = 0;
+        this.sprzeglo = new Sprzeglo();
+    }
+
+    public SkrzyniaBiegow(String producent, String model, int iloscBiegow, Sprzeglo sprzeglo) {
+        super(producent, model);
+        this.iloscBiegow = iloscBiegow;
+        this.aktualnyBieg = 0;
+        this.sprzeglo = sprzeglo;
+    }
+
+
+    public void zwiekszBieg() {
         if (aktualnyBieg < iloscBiegow) {
             aktualnyBieg++;
         }
     }
 
-    void zmniejszBieg(){
-        if (aktualnyBieg > 0){
+    public void zmniejszBieg(){
+        if (aktualnyBieg > 0) {
             aktualnyBieg--;
         }
+    }
+
+    public void zerujBieg() {
+        this.aktualnyBieg = 0;
+    }
+
+    public int getAktualnyBieg() {
+        return aktualnyBieg;
+    }
+
+    public int getIloscBiegow() {
+        return iloscBiegow;
+    }
+
+    public Sprzeglo getSprzeglo() {
+        return sprzeglo;
     }
 }

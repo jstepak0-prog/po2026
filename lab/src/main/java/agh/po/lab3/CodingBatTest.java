@@ -15,6 +15,17 @@ public class CodingBatTest {
     }
 
     @org.junit.Test
+    public void doubleX2() {
+        assertEquals(false, codingBat.doubleX("axbxdx"));
+    }
+
+    @org.junit.Test
+    public void doubleX3() {
+        assertEquals(true, codingBat.doubleX("abbxx"));
+    }
+
+
+    @org.junit.Test
     public void test_map() {
 
         Map<String, String> map = new HashMap<String, String>();

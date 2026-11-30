@@ -1,16 +1,22 @@
 package agh.po.symulator;
 
 public class Pozycja {
-    double x;
-    double y;
+    private double x;
+    private double y;
+
+    public Pozycja(){
+        this.x = 0.0;
+        this.y = 0.0;
+    }
 
     public Pozycja(double x, double y){
         this.x = x;
         this.y = y;
     }
-    void aktualizujPozycję(double deltaX, double deltaY){
-        this.x = x + deltaX;
-        this.y = y + deltaY;
+
+    public void aktualizujPozycje(double dodajX, double dodajY){
+        this.x += dodajX;
+        this.y += dodajY;
     }
 
     public String getPozycja(){
