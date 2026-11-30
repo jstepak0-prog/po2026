@@ -6,7 +6,7 @@ public class Silnik extends Komponent{
 
     public Silnik() {
         super();
-        this.maxObroty = 6000;
+        this.maxObroty = 5000;
         this.obroty = 0;
     }
 
@@ -17,11 +17,31 @@ public class Silnik extends Komponent{
     }
 
     public void uruchom(){
-        this.obroty = 900;
+        this.obroty = 800;
+        System.out.println("silnik uruchomiony.");
+        System.out.println("obroty = " + obroty);
     }
 
     public void zatrzymaj(){
         this.obroty = 0;
+        System.out.println("silnik zatrzymany.");
+        System.out.println("obroty = " + obroty);
+    }
+
+    public void zwiekszObroty() {
+        obroty = obroty + 100;
+        if (obroty > maxObroty) {
+            obroty = maxObroty;
+        }
+        System.out.println("obroty = " + obroty);
+    }
+
+    public void zmniejszObroty() {
+        obroty = obroty - 100;
+        if (obroty < 800) {
+            obroty = 800;
+        }
+        System.out.println("obroty = " + obroty);
     }
 
     public int getObroty() {

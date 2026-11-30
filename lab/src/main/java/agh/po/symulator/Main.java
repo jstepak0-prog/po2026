@@ -28,5 +28,15 @@ public class Main {
 
 
         innySamochod.wyswietlStan();
+
+
+        Pozycja cel2 = new Pozycja(30, 40);
+        double dt = 0.1;
+        double v = 100;
+
+
+
+
+
     }
 }

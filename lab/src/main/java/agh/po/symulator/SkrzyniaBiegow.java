@@ -21,14 +21,18 @@ public class SkrzyniaBiegow extends Komponent{
 
 
     public void zwiekszBieg() {
-        if (aktualnyBieg < iloscBiegow) {
-            aktualnyBieg++;
+        if (sprzeglo.jakiStanSprzegla()) {
+            if (aktualnyBieg < iloscBiegow) {
+                aktualnyBieg++;
+            }
         }
     }
 
     public void zmniejszBieg(){
-        if (aktualnyBieg > 0) {
-            aktualnyBieg--;
+        if (sprzeglo.jakiStanSprzegla()) {
+            if (aktualnyBieg > 0) {
+                aktualnyBieg--;
+            }
         }
     }
 
