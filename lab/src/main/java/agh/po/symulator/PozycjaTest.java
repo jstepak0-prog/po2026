@@ -16,7 +16,7 @@ class PozycjaTest {
 
     @org.junit.jupiter.api.Test
     void testprzemiesc2() {
-        Pozycja p = new Pozycja(10,10);
+        Pozycja p = new Pozycja(0,0);
         Pozycja cel = new Pozycja(30,40);
 
         p.przemiesc(0.1,100, cel);
